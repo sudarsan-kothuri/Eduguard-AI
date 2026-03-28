@@ -1,0 +1,5 @@
+age,gender,attendance,marks,family_income,parent_education,distance,dropout
+15,1,90,85,50000,3,2,0
+16,0,60,55,25000,2,5,0
+17,1,35,30,10000,0,10,1
+18,0,20,25,8000,0,15,1cd src
